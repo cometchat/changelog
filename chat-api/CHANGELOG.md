@@ -1,3 +1,16 @@
+# Chat API v3.18.1 | 2026-11-30
+
+## New
+- None
+
+## Enhancements
+- None
+
+## Fixes
+- Fixed an issue where REST API calls made without the onBehalfOf header were blocked by RBAC restrictions set on the Default role.
+- Fixed an issue where the blocked users list was controlled by the User Listing permission instead of the Blocked User Listing permission.
+- Fixed an issue where approving a thread reply that had been edited while it was blocked by moderation made the reply visible but did not add it to the thread's reply count.
+
 # Chat API v3.18.0 | 2026-11-17
 
 ## New

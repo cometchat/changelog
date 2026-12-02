@@ -1,4 +1,4 @@
-# Dashboard v3.15.62 | 2026-12-XX
+# Dashboard v3.15.62 | 2026-12-03
 
 ## New
 

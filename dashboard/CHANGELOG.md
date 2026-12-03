@@ -2,12 +2,12 @@
 
 ## New
 
-- Added a Language and Direction section under Layout in the UI Kit Builder. You can choose the language (English, Arabic or the browser's language) and the layout direction (Auto, Left to right or Right to left). Auto follows the language. The preview updates straight away, and the exported React and Angular apps open in the chosen language and direction.
+- Added a Language and Direction section under Layout in the UI Kit Builder. You can choose the language (English, Arabic or the browser's language) and the layout direction (Auto, Left to right or Right to left). Auto follows the language. Exported React and Angular apps open in the chosen language and direction.
 
 ## Enhancements
 
-- Upgraded the UI Kit Builder to UI Kit v7.4.0, which adds right-to-left (RTL) layout and an Arabic UI. The exported React app uses UI Kit v7.4.0 and the exported Angular app uses UI Kit v5.4.0.
-- The exported Angular app now opens in English by default instead of following the browser's language. To keep the previous behaviour, choose Browser language under Layout → Language and Direction.
+- Upgraded the UI Kit Builder to UI Kit v7.4.1. Exported React apps now use UI Kit v7.4.1 and exported Angular apps use UI Kit v5.4.0.
+- Newly exported Angular apps now open in English by default instead of following the browser's language. To keep the previous behaviour, choose Browser language under Layout → Language and Direction.
 
 ## Fixes
 

@@ -11,7 +11,7 @@
 
 ## Fixes
 
-- Fixed an issue in the UI Kit Builder preview where the avatar in the user details panel appeared squashed.
+- None
 
 # Dashboard v3.15.61 | 2026-11-19
 

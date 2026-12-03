@@ -12,7 +12,6 @@
 ## Fixes
 
 - Fixed an issue in the UI Kit Builder preview where the avatar in the user details panel appeared squashed.
-- Fixed an issue where usage for the current billing cycle failed to load for some apps.
 
 # Dashboard v3.15.61 | 2026-11-19
 

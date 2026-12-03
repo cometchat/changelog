@@ -1,3 +1,18 @@
+# Dashboard v3.15.62 | 2026-12-03
+
+## New
+
+- Added a Language and Direction section under Layout in the UI Kit Builder. You can choose the language (English, Arabic or the browser's language) and the layout direction (Auto, Left to right or Right to left). Auto follows the language. Exported React and Angular apps open in the chosen language and direction.
+
+## Enhancements
+
+- Upgraded the UI Kit Builder to UI Kit v7.4.1. Exported React apps now use UI Kit v7.4.1 and exported Angular apps use UI Kit v5.4.0.
+- Newly exported Angular apps now open in English by default instead of following the browser's language. To keep the previous behaviour, choose Browser language under Layout → Language and Direction.
+
+## Fixes
+
+- None
+
 # Dashboard v3.15.61 | 2026-11-19
 
 ## New

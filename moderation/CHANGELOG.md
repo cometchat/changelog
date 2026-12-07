@@ -1,3 +1,12 @@
+# Moderation v1.5.2 | 2026-12-08
+## New
+- None
+## Enhancements
+- None
+## Fixes
+- Fixed an issue where creating or editing the same rule or keyword list at the same time could create duplicate entries.
+- Simultaneous edits to the same rule or keyword list now return a `409` conflict error instead of a server error, so the request can be safely retried.
+
 # Moderation v1.5.0 | 2026-11-04
 ## New
 - Introduced Custom API payload version 2, which includes previous conversation messages along with their moderation statuses, providing additional context for moderation decisions.

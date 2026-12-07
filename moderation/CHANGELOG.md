@@ -4,8 +4,8 @@
 ## Enhancements
 - None
 ## Fixes
-- Fixed an issue where creating or editing the same rule or keyword list at the same time could create duplicate entries.
-- Simultaneous edits to the same rule or keyword list now return a `409` conflict error instead of a server error, so the request can be safely retried.
+- Fixed duplicate rules and keyword lists created by simultaneous requests.
+- Simultaneous edits to the same rule or keyword list now return `409` instead of `500`.
 
 # Moderation v1.5.0 | 2026-11-04
 ## New

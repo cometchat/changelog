@@ -1,3 +1,18 @@
+# Dashboard v3.15.63 | 2026-12-08
+
+## New
+
+- None
+
+## Enhancements
+
+- None
+
+## Fixes
+
+- Fixed an issue where billing usage did not load for some apps on non-annual plans.
+- Fixed an issue where the search box stretched to the full width of the page after moving between pages.
+
 # Dashboard v3.15.62 | 2026-12-03
 
 ## New

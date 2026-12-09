@@ -1,3 +1,14 @@
+# Extensions v3.0.19 | 2026-12-09
+## New
+- None
+
+## Enhancements
+- None
+
+## Fixes
+- Added a safeguard in the Email Notification extension to detect and clear stale pending-email markers when unread-message email notifications stop being delivered for a conversation. This helps prevent notifications from becoming indefinitely blocked and ensures subsequent email alerts can be delivered as expected.
+<br/>
+
 # Extensions v3.0.18 | 2026-09-26
 ## New
 - None

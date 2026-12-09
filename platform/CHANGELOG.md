@@ -1,3 +1,13 @@
+# Platform v3.4.0 | 2026-12-10
+## New
+- Introducing the `usage_threshold_approaching` and `usage_threshold_breached` webhooks, which fire when an app's MAU or PCC usage approaches or reaches its plan limit.
+
+## Enhancements
+- None
+
+## Fixes
+- None
+
 # Platform v3.3.3 | 2026-11-12
 ## New
 - None

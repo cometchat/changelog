@@ -1,3 +1,17 @@
+# Dashboard v3.15.64 | 2026-12-17
+
+## New
+
+- None
+
+## Enhancements
+
+- Signing in from the CometChat CLI or an AI tool now shows a confirmation screen, where you choose Allow or Cancel before access is given.
+
+## Fixes
+
+- None
+
 # Dashboard v3.15.63 | 2026-12-08
 
 ## New

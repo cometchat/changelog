@@ -1,3 +1,18 @@
+# Notifications v1.10.0 | 2026-12-22
+
+## New
+- Added Mailgun and Postmark as email notification providers. Message and digest emails are sent using a template stored in your Mailgun or Postmark account. If no template is set, no email is sent and the notification log shows `MISSING_TEMPLATE`. Mailgun's US and EU regions are both supported. Keep only one email provider enabled at a time, or your users get duplicate emails.
+- Added support for sending campaign emails and SMS, available with the upcoming Campaigns v0.2.0 release. Campaign emails are sent through SendGrid, Mailgun, Postmark or a custom email webhook, and campaign SMS through Twilio or a custom SMS webhook. Delivery results, email opens and clicks, and the reasons for failed sends will appear in Campaigns.
+- Custom email webhooks will receive a new `campaign-email-delivery` trigger for campaign emails. Respond with a 2xx status within 5 seconds, or the email is marked as unconfirmed. If your webhook rejects triggers it doesn't recognize, update it before you send email campaigns.
+- Custom SMS webhooks will receive campaign SMS with the text in `smsContent` and an empty `messages` array.
+
+## Enhancements
+- None
+
+## Fixes
+- None
+<br/>
+
 # Notifications v1.9.8 | 2026-11-02
 
 ## New

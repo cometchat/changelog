@@ -1,3 +1,28 @@
+# Campaigns v0.2.0 | 2026-12-21
+
+## New
+- Email and SMS channels - each app can now create one email channel and one SMS channel and send campaigns on them.
+- Email and SMS provider settings - configure SendGrid, Mailgun, Postmark or a custom webhook for email, and Twilio or a custom webhook for SMS, from the notification settings in Campaigns.
+- Email tracking - turn on "Enable tracking webhooks (Campaign only)" on a SendGrid, Mailgun or Postmark provider to get a webhook URL for your provider account. Delivered, opened, clicked and bounced events then appear in campaign analytics.
+- SMS delivery receipts - turn on "Enable delivery receipts (Campaign only)" on the Twilio provider to see which campaign SMS were delivered or failed.
+- Email and SMS templates - build email content with a card builder and a light and dark preview that produces email-client-safe HTML, and write SMS content in a plain-text composer.
+- Sequences can stop on email delivered, opened or clicked, and on SMS delivered.
+- Per-recipient delivery and engagement on each campaign page, and per-channel analytics with drill-down by channel.
+- Failed email and SMS sends show the reason, and sends the provider could not confirm show as Unconfirmed.
+- The recipient picker flags users who have no email address or phone number on file.
+
+## Enhancements
+- Sending a campaign is now protected against double submission. A second Send for the same campaign is rejected with an error instead of sending the campaign twice.
+- Recipients with no email address or phone number are marked Failed before anything is sent, instead of being reported as sent.
+- Turning a provider off now disables it and keeps its saved credentials.
+- The retention period now also removes email and SMS delivery records.
+- The Campaigns pages now match the CometChat dashboard's design.
+
+## Fixes
+- Fixed an issue where delivered and read counts in the campaign list and the campaign page disagreed when an open or click arrived before the delivery event.
+- Fixed an issue where changes to template variables were lost if the template was saved without editing the channel content.
+<br/>
+
 # Campaigns v0.1.2 | 2026-11-26
 ## New
 - None

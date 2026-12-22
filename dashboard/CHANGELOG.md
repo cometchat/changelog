@@ -3,10 +3,11 @@
 ## New
 
 - Added Mailgun and Postmark as email providers under Notifications → Settings → Providers.
+- Added a Connect legacy ringing setting under Voice & Video Calls → Settings, so users on older app versions still receive calls from apps built with Calls SDK 5.1. The page also links to the migration guides.
 
 ## Enhancements
 
-- None
+- In Notifications → Preferences, Call Events now shows only Call initiated. Events used only by older app versions are under Show legacy, with their settings kept.
 
 ## Fixes
 

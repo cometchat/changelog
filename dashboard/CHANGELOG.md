@@ -1,3 +1,17 @@
+# Dashboard v3.15.65 | 2026-12-23
+
+## New
+
+- Added Mailgun and Postmark as email providers under Notifications → Settings → Providers.
+
+## Enhancements
+
+- None
+
+## Fixes
+
+- None
+
 # Dashboard v3.15.64 | 2026-12-17
 
 ## New

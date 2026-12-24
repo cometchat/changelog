@@ -1,3 +1,18 @@
+# Dashboard v3.15.65 | 2026-12-23
+
+## New
+
+- Added Mailgun and Postmark as email providers under Notifications → Settings → Providers.
+- Added a Connect legacy ringing setting under Voice & Video Calls → Settings, so users on older app versions still receive calls from apps built with Calls SDK 5.1. The page also links to the migration guides.
+
+## Enhancements
+
+- In Notifications → Preferences, Call Events now shows only Call initiated. Events used only by older app versions are under Show legacy, with their settings kept.
+
+## Fixes
+
+- None
+
 # Dashboard v3.15.64 | 2026-12-17
 
 ## New

@@ -1,3 +1,15 @@
+# Notifications v1.10.0 | 2026-12-22
+
+## New
+- Added Mailgun and Postmark as email notification providers.
+
+## Enhancements
+- None
+
+## Fixes
+- None
+<br/>
+
 # Notifications v1.9.8 | 2026-11-02
 
 ## New

@@ -7,8 +7,8 @@
 - SMS delivery receipts - turn on "Enable delivery receipts (Campaign only)" on the Twilio provider to see which campaign SMS were delivered or failed.
 - Email and SMS templates - build email content with a card builder and a light and dark preview that produces email-client-safe HTML, and write SMS content in a plain-text composer.
 - Sequences can stop on email delivered, opened or clicked, and on SMS delivered.
-- Per-recipient delivery and engagement on each campaign page, and per-channel analytics with drill-down by channel.
-- Failed email and SMS sends show the reason, and sends the provider could not confirm show as Unconfirmed.
+- Per-recipient delivery and engagement on email campaign pages, and per-channel analytics with drill-down by channel.
+- Failed email sends show the reason, and email sends the provider could not confirm show as Unconfirmed.
 - The recipient picker flags users who have no email address or phone number on file.
 
 ## Enhancements

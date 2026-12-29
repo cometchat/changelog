@@ -1,3 +1,18 @@
+# Dashboard v3.15.66 | 2026-12-30
+
+## New
+
+- Added Organizations and single sign-on (SSO): group your apps into organizations, manage members, Teams and verified domains, and let members sign in with their company login.
+
+## Enhancements
+
+- The CLI login success page now has a Back to dashboard button.
+
+## Fixes
+
+- Fixed app pages that sometimes showed "not available in your current plan" although the plan includes the feature.
+- Updated third-party packages with security fixes.
+
 # Dashboard v3.15.65 | 2026-12-23
 
 ## New

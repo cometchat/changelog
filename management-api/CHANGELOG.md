@@ -1,3 +1,14 @@
+# Management API v1.9.0 | 2026-11-30
+## New
+- Introduced organization management and access control, including centralized app management, team-based access, email domain verification, and single sign-on (SSO) support.
+
+## Enhancements
+- None
+
+## Fixes
+- None
+<br/>
+
 # Management API v1.8.0 | 2026-11-19
 ## New
 - Added support for the Analyst and Billing dashboard roles, enabling users with these roles to access their respective dashboards.

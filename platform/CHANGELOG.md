@@ -1,3 +1,33 @@
+# Platform v3.4.0 | 2026-12-10
+## New
+- Introducing the `usage_threshold_approaching` and `usage_threshold_breached` webhooks, which fire when an app's MAU or PCC usage approaches or reaches its plan limit.
+
+## Enhancements
+- None
+
+## Fixes
+- None
+
+# Platform v3.3.3 | 2026-11-12
+## New
+- None
+
+## Enhancements
+- Webhook requests now time out if the endpoint doesn't respond in time.
+
+## Fixes
+- None
+
+# Platform v3.3.2 | 2026-10-16
+## New
+- None
+
+## Enhancements
+- Improved call status updates by automatically retrying failed attempts, helping keep call logs and webhooks accurate during temporary interruptions.
+
+## Fixes
+- None
+
 # Platform v3.3.1 | 2026-10-06
 ## New
 - Introducing the moderation_engine_failed webhook, which fires when AI or Custom API moderation fails to return a decision.

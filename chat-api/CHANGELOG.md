@@ -1,3 +1,14 @@
+# Chat API v3.19.0 | 2026-12-30
+
+## New
+- Added native Polls support to core chat, removing the need for a separate extension. Users can now create polls in one-on-one and group conversations, with live results and enhanced features.
+
+## Enhancements
+- None
+
+## Fixes
+- None
+
 # Chat API v3.18.1 | 2026-11-30
 
 ## New

@@ -2,15 +2,17 @@
 
 ## New
 
-- Added Organizations and single sign-on (SSO): group your apps into organizations, manage members, Teams and verified domains, and let members sign in with their company login.
+- Added Organizations, where you can group your apps, manage members and teams, and choose which apps each team can access. Teams depend on your plan.
+- Added single sign-on (SSO), so members can sign in with their company login after you verify your company domain. Directory sync (SCIM) can keep members and teams up to date automatically. Availability depends on your plan.
 
 ## Enhancements
 
 - The CLI login success page now has a Back to dashboard button.
+- Apps scheduled for deletion now show a clear message on their pages.
 
 ## Fixes
 
-- Fixed app pages that sometimes showed "not available in your current plan" although the plan includes the feature.
+- Fixed an issue where app pages sometimes appeared locked even though the plan includes the feature.
 - Updated third-party packages with security fixes.
 
 # Dashboard v3.15.65 | 2026-12-23

@@ -1,3 +1,15 @@
+# Notifications v1.11.0 | 2026-12-31
+
+## New
+- Added push, email and SMS notifications for polls. They use your existing poll notification templates, including privacy templates.
+
+## Enhancements
+- If a poll's question is edited before its email or SMS notification is sent, the notification now shows the updated question.
+
+## Fixes
+- None
+<br/>
+
 # Notifications v1.10.0 | 2026-12-22
 
 ## New

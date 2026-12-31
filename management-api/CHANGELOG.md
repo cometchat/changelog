@@ -1,4 +1,4 @@
-# Management API v1.9.0 | 2026-11-30
+# Management API v1.9.0 | 2026-12-30
 ## New
 - Introduced organization management and access control, including centralized app management, team-based access, email domain verification, and single sign-on (SSO) support.
 
